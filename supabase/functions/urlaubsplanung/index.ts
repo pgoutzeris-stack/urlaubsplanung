@@ -3,6 +3,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.49.0";
 
 const DEFAULT_CORS = [
   "https://pgoutzeris-stack.github.io",
+  "https://roots-intranet.app",
   "http://127.0.0.1:5500",
   "http://localhost:5500",
   "http://127.0.0.1:8080",
